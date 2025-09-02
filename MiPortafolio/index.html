@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio - Alexis Torres</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <h1>Portafolio</h1>
+      <!-- Botón hamburguesa -->
+      <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+      <!-- Menú -->
+      <ul id="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="seccion">
+    <h2>¡Hola! Soy <span class="resaltado">Alexis Torres</span></h2>
+    <p class="intro-text">Soy estudiante de Ingeniería de Sistemas e Informática, apasionado por la tecnología, el
+      desarrollo de software y el aprendizaje constante.</p>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="seccion">
+    <h2>Sobre mí</h2>
+    <div class="perfil">
+      <img src="img/perfil.jpg" alt="Foto de Alexis Torres" class="foto-perfil" />
+      <div class="descripcion">
+        <p>Mi nombre es <strong>Alexis Torres</strong>, estudiante universitario con un fuerte interés en el desarrollo
+          de software y las tecnologías emergentes.</p>
+        <p>Me apasionan los videojuegos y disfruto de la música como inspiración en mis procesos creativos. Actualmente,
+          curso el tercer ciclo electivo de mi carrera universitaria.</p>
+        <p>Tengo especial interés en <strong>Python</strong> y <strong>Java</strong>, además de aprender <strong>HTML</strong>, <strong>CSS</strong> y <strong>JavaScript</strong> para ampliar mis conocimientos en desarrollo web.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="seccion">
+    <h2>Proyectos</h2>
+    <div class="proyecto">
+      <img src="img/proyecto1.png" alt="Landing Page de Panadería" />
+      <h3>Landing Page de Panadería</h3>
+      <p>Diseño simple con enfoque visual para una panadería local.</p>
+      <a href="#" class="btn" target="_blank">Ver Demo</a>
+      <a href="#" class="btn" target="_blank">Código Fuente</a>
+    </div>
+    <div class="proyecto">
+      <img src="img/proyecto2.png" alt="Calculadora en JavaScript" />
+      <h3>Calculadora con JavaScript</h3>
+      <p>Calculadora funcional construida con JavaScript puro.</p>
+      <a href="#" class="btn" target="_blank">Ver Demo</a>
+      <a href="#" class="btn" target="_blank">Código Fuente</a>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section id="habilidades" class="seccion">
+    <h2>Habilidades</h2>
+    <ul class="habilidades">
+      <li>HTML5 — Maquetación semántica y estructura de páginas web.</li>
+      <li>CSS3 — Estilización de interfaces y diseño responsivo.</li>
+      <li>JavaScript — Lógica de programación y comportamiento dinámico en sitios web.</li>
+      <li>Git & GitHub — Control de versiones y colaboración en proyectos.</li>
+    </ul>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="seccion">
+    <h2>Contacto</h2>
+    <form id="formulario-contacto">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required />
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" required></textarea>
+
+      <button type="submit">Enviar</button>
+      <p id="mensaje-confirmacion"></p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Alexis Torres. Todos los derechos reservados.</p>
+    <div class="redes">
+      <a href="https://github.com/Alexis9572" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="mailto:60729584@continental.edu.pe" aria-label="Correo"><i class="fas fa-envelope"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
